@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 270" width="740" height="270" role="img" aria-label="Prefix and postfix increment">
+<title>Prefix and postfix increment</title><rect width="740" height="270" rx="16" fill="#0f172a"/>
+<rect x="16" y="16" width="350" height="238" rx="12" fill="#111c33" stroke="#334155" stroke-width="1" />
+<text x="191" y="54" font-size="28" fill="#22c55e" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">++v</text>
+<text x="191" y="80" font-size="15" fill="#94a3b8" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">Prefix: change, then return</text>
+<rect x="32" y="112" width="100" height="58" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="82" y="148" font-size="18" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">{1, 2}</text>
+<text x="82" y="196" font-size="14" fill="#94a3b8" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">v before</text>
+<rect x="141" y="112" width="100" height="58" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="191" y="148" font-size="18" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">{2, 3}</text>
+<text x="191" y="196" font-size="14" fill="#94a3b8" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">v after</text>
+<rect x="250" y="112" width="100" height="58" rx="5" fill="#1e293b" stroke="#22c55e" stroke-width="2.5" />
+<text x="300" y="148" font-size="18" fill="#22c55e" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">{2, 3}</text>
+<text x="300" y="196" font-size="14" fill="#94a3b8" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">returned</text>
+<text x="191" y="232" font-size="15" fill="#e2e8f0" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">returns vect2&amp; (the object itself)</text>
+<rect x="374" y="16" width="350" height="238" rx="12" fill="#111c33" stroke="#334155" stroke-width="1" />
+<text x="549" y="54" font-size="28" fill="#facc15" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">v++</text>
+<text x="549" y="80" font-size="15" fill="#94a3b8" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">Postfix: copy, change, return the copy</text>
+<rect x="390" y="112" width="100" height="58" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="440" y="148" font-size="18" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">{1, 2}</text>
+<text x="440" y="196" font-size="14" fill="#94a3b8" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">v before</text>
+<rect x="499" y="112" width="100" height="58" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="549" y="148" font-size="18" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">{2, 3}</text>
+<text x="549" y="196" font-size="14" fill="#94a3b8" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">v after</text>
+<rect x="608" y="112" width="100" height="58" rx="5" fill="#1e293b" stroke="#facc15" stroke-width="2.5" />
+<text x="658" y="148" font-size="18" fill="#facc15" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">{1, 2}</text>
+<text x="658" y="196" font-size="14" fill="#94a3b8" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">returned</text>
+<text x="549" y="232" font-size="15" fill="#e2e8f0" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">returns vect2 (a copy)</text>
+</svg>

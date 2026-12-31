@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390" role="img" aria-label="The diamond inheritance of the bags">
+<title>The diamond inheritance of the bags</title><rect width="760" height="390" rx="16" fill="#0f172a"/>
+<line x1="130" y1="166" x2="314.5" y2="88.3" stroke="#94a3b8" stroke-width="2.5"/><polygon points="320.0,86.0 314.7,93.3 311.1,84.7" fill="#94a3b8"/>
+<line x1="380" y1="166" x2="380.0" y2="92.0" stroke="#94a3b8" stroke-width="2.5"/><polygon points="380.0,86.0 384.6,93.7 375.4,93.7" fill="#94a3b8"/>
+<line x1="630" y1="166" x2="445.5" y2="88.3" stroke="#94a3b8" stroke-width="2.5"/><polygon points="440.0,86.0 448.9,84.7 445.3,93.3" fill="#94a3b8"/>
+<line x1="200" y1="304" x2="134.1" y2="234.4" stroke="#94a3b8" stroke-width="2.5"/><polygon points="130.0,230.0 138.7,232.4 131.9,238.8" fill="#94a3b8"/>
+<line x1="280" y1="304" x2="345.9" y2="234.4" stroke="#94a3b8" stroke-width="2.5"/><polygon points="350.0,230.0 348.1,238.8 341.3,232.4" fill="#94a3b8"/>
+<line x1="480" y1="304" x2="414.1" y2="234.4" stroke="#94a3b8" stroke-width="2.5"/><polygon points="410.0,230.0 418.7,232.4 411.9,238.8" fill="#94a3b8"/>
+<line x1="560" y1="304" x2="625.9" y2="234.4" stroke="#94a3b8" stroke-width="2.5"/><polygon points="630.0,230.0 628.1,238.8 621.3,232.4" fill="#94a3b8"/>
+<rect x="290" y="22" width="180" height="58" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2.5" />
+<text x="380.0" y="47" font-size="16" fill="#38bdf8" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">bag</text>
+<text x="380.0" y="68" font-size="13" fill="#94a3b8" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">insert, print, clear</text>
+<rect x="30" y="166" width="200" height="58" rx="10" fill="#1e293b" stroke="#334155" stroke-width="2.5" />
+<text x="130.0" y="191" font-size="16" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">array_bag</text>
+<text x="130.0" y="212" font-size="13" fill="#94a3b8" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">given: an array</text>
+<rect x="280" y="166" width="200" height="58" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2.5" />
+<text x="380.0" y="191" font-size="16" fill="#38bdf8" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">searchable_bag</text>
+<text x="380.0" y="212" font-size="13" fill="#94a3b8" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">given: adds has()</text>
+<rect x="530" y="166" width="200" height="58" rx="10" fill="#1e293b" stroke="#334155" stroke-width="2.5" />
+<text x="630.0" y="191" font-size="16" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">tree_bag</text>
+<text x="630.0" y="212" font-size="13" fill="#94a3b8" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">given: a search tree</text>
+<rect x="100" y="304" width="250" height="58" rx="10" fill="#1e293b" stroke="#22c55e" stroke-width="2.5" />
+<text x="225.0" y="329" font-size="16" fill="#22c55e" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">searchable_array_bag</text>
+<text x="225.0" y="350" font-size="13" fill="#94a3b8" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">you write: has() with a loop</text>
+<rect x="410" y="304" width="250" height="58" rx="10" fill="#1e293b" stroke="#22c55e" stroke-width="2.5" />
+<text x="535.0" y="329" font-size="16" fill="#22c55e" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">searchable_tree_bag</text>
+<text x="535.0" y="350" font-size="13" fill="#94a3b8" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">you write: has() with recursion</text>
+</svg>

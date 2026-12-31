@@ -2,12 +2,14 @@
 
 # 🎓 42 Exam Rank 05
 
-**BSQ and Life explained with drawings, diagrams and examples.**
+**All five exercises explained with drawings, diagrams and examples.**
 
 <img src="level1/BSQ/assets/solution.svg" alt="BSQ: the biggest square on the example map" width="560">
 <img src="level1/Life/assets/glider.svg" alt="Life: an animated glider" width="230">
 
-### [🟩 Full BSQ guide](level1/BSQ/README.md) · [🧬 Full Life guide](level1/Life/README.md)
+**Level 0:** [🧭 vect2](level0/vect2/README.md) · [🔢 bigint](level0/bigint/README.md) · [🎒 polyset](level0/polyset/README.md)
+
+**Level 1:** [🟩 BSQ](level1/BSQ/README.md) · [🧬 Life](level1/Life/README.md)
 
 </div>
 
@@ -24,9 +26,43 @@ flowchart LR
     L1 --> F["Life"]
 ```
 
-You get one exercise from each level. This page explains the two **Level 1** exercises.
+You get one exercise from each level. This page gives the main idea of each one, and every exercise has its own full guide.
 
 ---
+
+# Level 0: C++
+
+## 🧭 vect2: a 2D vector
+
+A class with two `int`s that supports `+`, `-`, `*`, `++`, `[]`, `==` and printing as `{x, y}`.
+
+<img src="level0/vect2/assets/addition.svg" alt="Adding two vectors" width="740">
+
+➡️ [Operators, reference or copy, and exam checklist](level0/vect2/README.md)
+
+---
+
+## 🔢 bigint: a number with no limit
+
+The number is stored as text, so it can have any length. Addition works like on paper, with a carry.
+
+<img src="level0/bigint/assets/addition.svg" alt="999 + 27 = 1026 with the carry shown" width="740">
+
+➡️ [Addition, digit shift, comparison and exam checklist](level0/bigint/README.md)
+
+---
+
+## 🎒 polyset: bags and sets
+
+Add a `has()` function to two bags, then wrap a bag in a `set` that refuses duplicates.
+
+<img src="level0/polyset/assets/set.svg" alt="A set wraps a bag and refuses duplicates" width="760">
+
+➡️ [Inheritance, searching, the set and exam checklist](level0/polyset/README.md)
+
+---
+
+# Level 1: C
 
 ## 🟩 BSQ: Biggest Square
 
@@ -91,8 +127,8 @@ OOO$
 
 | Level | Exercise | Language | Files |
 |:-----:|----------|:--------:|-------|
-| 0 | bigint | C++ | [folder](level0/bigint) · [subject](level0/bigint/subject.txt) |
-| 0 | vect2 | C++ | [folder](level0/vect2) · [subject](level0/vect2/subject.txt) |
-| 0 | polyset | C++ | [folder](level0/polyset) · [subject](level0/polyset/subject.txt) |
+| 0 | bigint | C++ | [guide](level0/bigint/README.md) · [subject](level0/bigint/subject.txt) |
+| 0 | vect2 | C++ | [guide](level0/vect2/README.md) · [subject](level0/vect2/subject.txt) |
+| 0 | polyset | C++ | [guide](level0/polyset/README.md) · [subject](level0/polyset/subject.txt) |
 | 1 | BSQ | C | [guide](level1/BSQ/README.md) · [subject](level1/BSQ/subject.txt) |
 | 1 | Life | C | [guide](level1/Life/README.md) · [subject](level1/Life/subject.txt) |

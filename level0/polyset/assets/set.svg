@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" role="img" aria-label="A set wraps a bag and refuses duplicates">
+<title>A set wraps a bag and refuses duplicates</title><rect width="760" height="250" rx="16" fill="#0f172a"/>
+<text x="90" y="40" font-size="17" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">insert</text>
+<rect x="24" y="62" width="26" height="40" rx="5" fill="#1e293b" stroke="#334155" stroke-width="2" />
+<text x="37" y="89" font-size="18" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">5</text>
+<rect x="53" y="62" width="26" height="40" rx="5" fill="#1e293b" stroke="#334155" stroke-width="2" />
+<text x="66" y="89" font-size="18" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">3</text>
+<rect x="82" y="62" width="26" height="40" rx="5" fill="#1e293b" stroke="#334155" stroke-width="2" />
+<text x="95" y="89" font-size="18" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">8</text>
+<rect x="111" y="62" width="26" height="40" rx="5" fill="#1e293b" stroke="#f97316" stroke-width="2" />
+<text x="124" y="89" font-size="18" fill="#f97316" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">3</text>
+<rect x="140" y="62" width="26" height="40" rx="5" fill="#1e293b" stroke="#334155" stroke-width="2" />
+<text x="153" y="89" font-size="18" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">1</text>
+<line x1="178" y1="82" x2="232.0" y2="82.0" stroke="#94a3b8" stroke-width="2.5"/><polygon points="238.0,82.0 230.3,86.6 230.3,77.4" fill="#94a3b8"/>
+<rect x="250" y="24" width="484" height="200" rx="14" fill="#111c33" stroke="#22c55e" stroke-width="2.5" />
+<text x="270" y="52" font-size="20" fill="#22c55e" text-anchor="start" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">set</text>
+<text x="270" y="88" font-size="18" fill="#facc15" text-anchor="start" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">has(value)?</text>
+<text x="410" y="88" font-size="16" fill="#22c55e" text-anchor="start" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">no: insert it</text>
+<text x="540" y="88" font-size="16" fill="#f97316" text-anchor="start" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">yes: ignore it</text>
+<rect x="275" y="112" width="434" height="92" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2" />
+<text x="290" y="136" font-size="15" fill="#38bdf8" text-anchor="start" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">searchable_bag&amp;</text>
+<rect x="340" y="146" width="48" height="46" rx="5" fill="#0f172a" stroke="#334155" stroke-width="1" />
+<text x="364" y="177" font-size="22" fill="#22c55e" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">5</text>
+<rect x="418" y="146" width="48" height="46" rx="5" fill="#0f172a" stroke="#334155" stroke-width="1" />
+<text x="442" y="177" font-size="22" fill="#22c55e" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">3</text>
+<rect x="496" y="146" width="48" height="46" rx="5" fill="#0f172a" stroke="#334155" stroke-width="1" />
+<text x="520" y="177" font-size="22" fill="#22c55e" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">8</text>
+<rect x="574" y="146" width="48" height="46" rx="5" fill="#0f172a" stroke="#334155" stroke-width="1" />
+<text x="598" y="177" font-size="22" fill="#22c55e" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">1</text>
+<text x="97" y="136" font-size="14" fill="#f97316" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">the second 3 is refused</text>
+</svg>

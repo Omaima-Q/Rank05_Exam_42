@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 310" width="740" height="310" role="img" aria-label="Adding two vectors: (1, 2) + (3, 1) = (4, 3)">
+<title>Adding two vectors: (1, 2) + (3, 1) = (4, 3)</title><rect width="740" height="310" rx="16" fill="#0f172a"/>
+<line x1="40" y1="270" x2="40" y2="46" stroke="#94a3b8" stroke-width="2"/>
+<line x1="96" y1="270" x2="96" y2="46" stroke="#334155" stroke-width="1"/>
+<line x1="152" y1="270" x2="152" y2="46" stroke="#334155" stroke-width="1"/>
+<line x1="208" y1="270" x2="208" y2="46" stroke="#334155" stroke-width="1"/>
+<line x1="264" y1="270" x2="264" y2="46" stroke="#334155" stroke-width="1"/>
+<line x1="320" y1="270" x2="320" y2="46" stroke="#334155" stroke-width="1"/>
+<line x1="40" y1="270" x2="320" y2="270" stroke="#94a3b8" stroke-width="2"/>
+<line x1="40" y1="214" x2="320" y2="214" stroke="#334155" stroke-width="1"/>
+<line x1="40" y1="158" x2="320" y2="158" stroke="#334155" stroke-width="1"/>
+<line x1="40" y1="102" x2="320" y2="102" stroke="#334155" stroke-width="1"/>
+<line x1="40" y1="46" x2="320" y2="46" stroke="#334155" stroke-width="1"/>
+<line x1="40" y1="270" x2="93.3" y2="163.4" stroke="#38bdf8" stroke-width="4"/><polygon points="96.0,158.0 96.7,167.0 88.4,162.8" fill="#38bdf8"/>
+<line x1="96" y1="158" x2="258.3" y2="103.9" stroke="#f97316" stroke-width="4"/><polygon points="264.0,102.0 258.2,108.8 255.2,100.0" fill="#f97316"/>
+<line x1="40" y1="270" x2="259.2" y2="105.6" stroke="#22c55e" stroke-width="4"/><polygon points="264.0,102.0 260.6,110.3 255.0,102.9" fill="#22c55e"/>
+<text x="88" y="146" font-size="20" fill="#38bdf8" text-anchor="middle" font-weight="700" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">a</text>
+<text x="180.0" y="116.0" font-size="20" fill="#f97316" text-anchor="middle" font-weight="700" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">b</text>
+<text x="286" y="94" font-size="18" fill="#22c55e" text-anchor="middle" font-weight="700" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">a + b</text>
+<g xml:space="preserve">
+<text x="385" y="90" font-size="22" fill="#38bdf8" text-anchor="start" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">a     = {1, 2}</text>
+</g>
+<g xml:space="preserve">
+<text x="385" y="126" font-size="22" fill="#f97316" text-anchor="start" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">b     = {3, 1}</text>
+</g>
+<g xml:space="preserve">
+<text x="385" y="162" font-size="22" fill="#22c55e" text-anchor="start" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">a + b = {4, 3}</text>
+</g>
+<text x="385" y="214" font-size="17" fill="#e2e8f0" text-anchor="start" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">Add x to x and y to y.</text>
+<text x="385" y="242" font-size="16" fill="#94a3b8" text-anchor="start" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">On the drawing: walk along a, then along b.</text>
+</svg>
