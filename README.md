@@ -30,6 +30,19 @@ You get one exercise from each level. This page gives the main idea of each one,
 
 ---
 
+## 📝 My exam experience
+
+| Try | Level 0 question | Result |
+|:---:|------------------|:------:|
+| 1st | `vect2` | ❌ Not passed |
+| 2nd | `vect2` | ✅ Passed |
+
+I got `vect2` in Level 0 **both times**, and I passed it on my **second try**.
+
+If you don't pass the first time, don't give up. Review the question well, because you may get the same one again. My [vect2 guide](level0/vect2/README.md) explains it step by step.
+
+---
+
 # Level 0: C++
 
 ## 🧭 vect2: a 2D vector
