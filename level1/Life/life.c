@@ -75,7 +75,7 @@ void count_neighbors(t_game game,int  x,int y)
             int ny = y + dy;
             if(nx > 0 && nx < game.w && ny > 0 && ny < game.h)
             {
-                if(game.map[ny][nx] == '0';
+                if(game.map[ny][nx] == '0');
                     count++;
             }
         }
