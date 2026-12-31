@@ -14,4 +14,7 @@ typedef struct s_game
     char **map;
     
 } t_game;
+
+int count_neughbors(t_game game, int x, int y);
+
 #endif
