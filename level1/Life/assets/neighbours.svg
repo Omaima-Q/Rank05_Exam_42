@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 290" width="700" height="290" role="img" aria-label="The eight neighbours of a cell">
+<title>The eight neighbours of a cell</title><rect width="700" height="290" rx="16" fill="#0f172a"/>
+<rect x="28" y="28" width="72" height="72" rx="5" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+<text x="64" y="69" font-size="16" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">-1,-1</text>
+<rect x="106" y="28" width="72" height="72" rx="5" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+<text x="142" y="69" font-size="16" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">0,-1</text>
+<rect x="184" y="28" width="72" height="72" rx="5" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+<text x="220" y="69" font-size="16" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">+1,-1</text>
+<rect x="28" y="106" width="72" height="72" rx="5" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+<text x="64" y="147" font-size="16" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">-1,0</text>
+<rect x="106" y="106" width="72" height="72" rx="5" fill="#1e293b" stroke="#facc15" stroke-width="3" />
+<text x="142" y="147" font-size="16" fill="#facc15" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">cell</text>
+<rect x="184" y="106" width="72" height="72" rx="5" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+<text x="220" y="147" font-size="16" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">+1,0</text>
+<rect x="28" y="184" width="72" height="72" rx="5" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+<text x="64" y="225" font-size="16" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">-1,+1</text>
+<rect x="106" y="184" width="72" height="72" rx="5" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+<text x="142" y="225" font-size="16" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">0,+1</text>
+<rect x="184" y="184" width="72" height="72" rx="5" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+<text x="220" y="225" font-size="16" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">+1,+1</text>
+<text x="290" y="70" font-size="17" fill="#e2e8f0" text-anchor="start" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">dx, dy: the step to each neighbour</text>
+<text x="290" y="106" font-size="17" fill="#38bdf8" text-anchor="start" font-weight="400" font-family="ui-monospace,Menlo,Consolas,monospace">for dy = -1, 0, 1</text>
+<text x="312" y="142" font-size="17" fill="#38bdf8" text-anchor="start" font-weight="400" font-family="ui-monospace,Menlo,Consolas,monospace">for dx = -1, 0, 1</text>
+<text x="290" y="178" font-size="17" fill="#e2e8f0" text-anchor="start" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">skip 0,0 because that is the cell itself</text>
+<text x="290" y="214" font-size="17" fill="#e2e8f0" text-anchor="start" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">skip positions outside the board: they are dead</text>
+</svg>

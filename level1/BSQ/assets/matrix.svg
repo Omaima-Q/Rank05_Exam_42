@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" aria-label="From the map to the size matrix to the result">
+<title>From the map to the size matrix to the result</title><rect width="760" height="300" rx="16" fill="#0f172a"/>
+<text x="124" y="34" font-size="17" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">1. Read the map</text>
+<text x="124" y="282" font-size="14" fill="#94a3b8" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">4 × 4, two obstacles</text>
+<rect x="28" y="54" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="50" y="82" font-size="20" fill="#94a3b8" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">.</text>
+<rect x="76" y="54" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="98" y="82" font-size="20" fill="#94a3b8" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">.</text>
+<rect x="124" y="54" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="146" y="82" font-size="20" fill="#94a3b8" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">.</text>
+<rect x="172" y="54" width="44" height="44" rx="5" fill="#f97316" stroke="#334155" stroke-width="1" />
+<text x="194" y="82" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">o</text>
+<rect x="28" y="102" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="50" y="130" font-size="20" fill="#94a3b8" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">.</text>
+<rect x="76" y="102" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="98" y="130" font-size="20" fill="#94a3b8" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">.</text>
+<rect x="124" y="102" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="146" y="130" font-size="20" fill="#94a3b8" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">.</text>
+<rect x="172" y="102" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="194" y="130" font-size="20" fill="#94a3b8" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">.</text>
+<rect x="28" y="150" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="50" y="178" font-size="20" fill="#94a3b8" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">.</text>
+<rect x="76" y="150" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="98" y="178" font-size="20" fill="#94a3b8" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">.</text>
+<rect x="124" y="150" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="146" y="178" font-size="20" fill="#94a3b8" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">.</text>
+<rect x="172" y="150" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="194" y="178" font-size="20" fill="#94a3b8" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">.</text>
+<rect x="28" y="198" width="44" height="44" rx="5" fill="#f97316" stroke="#334155" stroke-width="1" />
+<text x="50" y="226" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">o</text>
+<rect x="76" y="198" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="98" y="226" font-size="20" fill="#94a3b8" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">.</text>
+<rect x="124" y="198" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="146" y="226" font-size="20" fill="#94a3b8" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">.</text>
+<rect x="172" y="198" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="194" y="226" font-size="20" fill="#94a3b8" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">.</text>
+<line x1="228" y1="148" x2="268.0" y2="148.0" stroke="#94a3b8" stroke-width="2.5"/><polygon points="274.0,148.0 266.3,152.6 266.3,143.4" fill="#94a3b8"/>
+<text x="380" y="34" font-size="17" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">2. Fill the matrix</text>
+<text x="380" y="282" font-size="14" fill="#94a3b8" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">first biggest value: 3</text>
+<rect x="284" y="54" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="306" y="83" font-size="20" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">1</text>
+<rect x="332" y="54" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="354" y="83" font-size="20" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">1</text>
+<rect x="380" y="54" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="402" y="83" font-size="20" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">1</text>
+<rect x="428" y="54" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="450" y="83" font-size="20" fill="#f97316" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">0</text>
+<rect x="284" y="102" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="306" y="131" font-size="20" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">1</text>
+<rect x="332" y="102" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="354" y="131" font-size="20" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">2</text>
+<rect x="380" y="102" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="402" y="131" font-size="20" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">2</text>
+<rect x="428" y="102" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="450" y="131" font-size="20" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">1</text>
+<rect x="284" y="150" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="306" y="179" font-size="20" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">1</text>
+<rect x="332" y="150" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="354" y="179" font-size="20" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">2</text>
+<rect x="380" y="150" width="44" height="44" rx="5" fill="#1e293b" stroke="#facc15" stroke-width="3" />
+<text x="402" y="179" font-size="20" fill="#facc15" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">3</text>
+<rect x="428" y="150" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="450" y="179" font-size="20" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">2</text>
+<rect x="284" y="198" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="306" y="227" font-size="20" fill="#f97316" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">0</text>
+<rect x="332" y="198" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="354" y="227" font-size="20" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">1</text>
+<rect x="380" y="198" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="402" y="227" font-size="20" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">2</text>
+<rect x="428" y="198" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="450" y="227" font-size="20" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">3</text>
+<line x1="484" y1="148" x2="524.0" y2="148.0" stroke="#94a3b8" stroke-width="2.5"/><polygon points="530.0,148.0 522.3,152.6 522.3,143.4" fill="#94a3b8"/>
+<text x="636" y="34" font-size="17" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">3. Draw the square</text>
+<text x="636" y="282" font-size="14" fill="#94a3b8" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">3 × 3, top left</text>
+<rect x="540" y="54" width="44" height="44" rx="5" fill="#22c55e" stroke="#334155" stroke-width="1" />
+<text x="562" y="82" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">x</text>
+<rect x="588" y="54" width="44" height="44" rx="5" fill="#22c55e" stroke="#334155" stroke-width="1" />
+<text x="610" y="82" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">x</text>
+<rect x="636" y="54" width="44" height="44" rx="5" fill="#22c55e" stroke="#334155" stroke-width="1" />
+<text x="658" y="82" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">x</text>
+<rect x="684" y="54" width="44" height="44" rx="5" fill="#f97316" stroke="#334155" stroke-width="1" />
+<text x="706" y="82" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">o</text>
+<rect x="540" y="102" width="44" height="44" rx="5" fill="#22c55e" stroke="#334155" stroke-width="1" />
+<text x="562" y="130" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">x</text>
+<rect x="588" y="102" width="44" height="44" rx="5" fill="#22c55e" stroke="#334155" stroke-width="1" />
+<text x="610" y="130" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">x</text>
+<rect x="636" y="102" width="44" height="44" rx="5" fill="#22c55e" stroke="#334155" stroke-width="1" />
+<text x="658" y="130" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">x</text>
+<rect x="684" y="102" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="706" y="130" font-size="20" fill="#94a3b8" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">.</text>
+<rect x="540" y="150" width="44" height="44" rx="5" fill="#22c55e" stroke="#334155" stroke-width="1" />
+<text x="562" y="178" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">x</text>
+<rect x="588" y="150" width="44" height="44" rx="5" fill="#22c55e" stroke="#334155" stroke-width="1" />
+<text x="610" y="178" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">x</text>
+<rect x="636" y="150" width="44" height="44" rx="5" fill="#22c55e" stroke="#334155" stroke-width="1" />
+<text x="658" y="178" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">x</text>
+<rect x="684" y="150" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="706" y="178" font-size="20" fill="#94a3b8" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">.</text>
+<rect x="540" y="198" width="44" height="44" rx="5" fill="#f97316" stroke="#334155" stroke-width="1" />
+<text x="562" y="226" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">o</text>
+<rect x="588" y="198" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="610" y="226" font-size="20" fill="#94a3b8" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">.</text>
+<rect x="636" y="198" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="658" y="226" font-size="20" fill="#94a3b8" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">.</text>
+<rect x="684" y="198" width="44" height="44" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+<text x="706" y="226" font-size="20" fill="#94a3b8" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">.</text>
+</svg>
