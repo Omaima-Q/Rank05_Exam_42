@@ -1,287 +1,121 @@
-/* ************************************************************************** */
-/*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   bsq.c                                              :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: fatkeski <fatkeski@student.42.fr>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2025/07/30 13:56:48 by fatkeski          #+#    #+#             */
-/*   Updated: 2025/08/01 18:26:24 by fatkeski         ###   ########.fr       */
-/*                                                                            */
-/* ************************************************************************** */
-
 #include "bsq.h"
 
-int loadElements(FILE* file, t_elements* elements)
+int min3(int a, int b, int c)
 {
-	// read the whole first line: "<lines><empty><obstacle><full>",
-	// spaces allowed anywhere (works for "9.ox" and "9 . o x")
-	char* line = NULL;
-	size_t cap = 0;
-	ssize_t len = getline(&line, &cap, file);
-	if(len == -1)
-	{
-		free(line);
-		return(-1);
-	}
-	if(line[len - 1] == '\n')
-		line[--len] = '\0';
-
-	int k = 0;
-	while(line[k] == ' ')
-		k++;
-	if(line[k] < '0' || line[k] > '9')
-	{
-		free(line);
-		return(-1);
-	}
-	elements->n_lines = 0;
-	while(line[k] >= '0' && line[k] <= '9')
-		elements->n_lines = elements->n_lines * 10 + (line[k++] - '0');
-
-	char chars[3];
-	int count = 0;
-	while(line[k])
-	{
-		if(line[k] != ' ')
-		{
-			if(count == 3)          // more than 3 characters -> invalid
-			{
-				free(line);
-				return(-1);
-			}
-			chars[count++] = line[k];
-		}
-		k++;
-	}
-	free(line);
-	if(count != 3)                  // a character is missing
-		return(-1);
-	elements->empty = chars[0];
-	elements->obstacle = chars[1];
-	elements->full = chars[2];
-
-	if(elements->n_lines <= 0)
-		return(-1);
-	if(elements->empty == elements->obstacle || elements->empty == elements->full || elements->obstacle == elements->full)
-		return(-1);
-	if(elements->empty < 32 || elements->empty > 126)
-		return(-1);
-	if(elements->obstacle < 32 || elements->obstacle > 126)
-		return(-1);
-	if(elements->full < 32 || elements->full > 126)
-		return(-1);
-
-	return(0);
+    if (b < a)
+        a = b;
+    if (c < a)
+        a = c;
+    return (a);
 }
 
-char* ft_substr(char* arr, int start, int len)
+void free_map(char **map)
 {
-	char* str = (char*)malloc(len + 1);
-	if (!str)
-		return (NULL);
-	int i = 0;
-	int j = 0;
-	while (arr[i])
-	{
-		if ((i >= start) && (j < len))
-		{
-			str[j] = arr[i];
-			j++;
-		}
-		i++;
-	}
-	str[j] = '\0';
-	return(str);
+    for (int i = 0; map[i]; i++)
+        free(map[i]);
+    free(map);
 }
 
-void free_map(char** arr)
+int load_header(FILE *fl, t_bsq *b)
 {
-	int	i = 0;
-	if(arr)
-	{
-		while (arr[i] != NULL)
-		{
-			free(arr[i]);
-			i++;
-		}
-		free(arr);
-	}
+    if (fscanf(fl, "%d %c %c %c\n", &b->h, &b->e, &b->o, &b->f) != 4)
+        return (1);
+    if (b->h <= 0 || b->e == b->o || b->e == b->f || b->o == b->f)
+        return (1);
+    return (b->e < 32 || b->e > 126 || b->o < 32 || b->o > 126
+        || b->f < 32 || b->f > 126);
 }
 
-int element_control(char** map, char c1, char c2)
+int load_map(FILE *fl, t_bsq *b)
 {
-	int i = 0;
-	while(map[i])
-	{
-		int j = 0;
-		while(map[i][j] != '\0')
-		{
-			if((map[i][j] != c1) && (map[i][j] != c2))
-				return(-1);
-			j++;
-		}
-		i++;
-	}
-	return(0);
+    for (int y = 0; y < b->h; y++)
+    {
+        size_t cap = 0;
+        int len = getline(&b->map[y], &cap, fl) - 1;
+
+        if (len < 1 || b->map[y][len] != '\n')
+            return (1);
+        b->map[y][len] = '\0';
+        if (y == 0)
+            b->w = len;
+        if (len != b->w)
+            return (1);
+        for (int x = 0; x < len; x++)
+            if (b->map[y][x] != b->e && b->map[y][x] != b->o)
+                return (1);
+    }
+    return (0);
 }
 
-int loadMap(FILE* file, t_map* map, t_elements* elements)
+void find_bsq(t_bsq *b)
 {
-	map->height = elements->n_lines;
-	map->grid = (char**)malloc((map->height + 1) * (sizeof(char *)));
-	map->grid[map->height] = NULL;
+    int m[b->h][b->w];
 
-	char* line = NULL;
-	size_t len = 0;
-
-	for(int i = 0; i < map->height; i++)
-	{
-		map->grid[i] = NULL;
-		ssize_t read = getline(&line, &len, file);
-		if(read == -1) 
-		{
-			free(line);
-			free_map(map->grid);
-			return(-1);
-		}
-		if(line[read - 1] == '\n')
-			read--;
-		else
-		{
-			free(line);
-			free_map(map->grid);
-			return(-1);
-		}
-		map->grid[i] = ft_substr(line, 0, read);
-		if(!(map->grid[i]))
-		{
-			free(line);
-			free_map(map->grid);
-			return(-1);
-		}
-
-		if(i == 0)
-			map->width = read;
-		else
-		{
-			if(map->width != read)
-			{
-				free(line);
-				free_map(map->grid);
-				return(-1);
-			}
-		}
-	}
-
-	// more lines than declared -> invalid map
-	if(getline(&line, &len, file) != -1)
-	{
-		free(line);
-		free_map(map->grid);
-		return(-1);
-	}
-
-	if(element_control(map->grid, elements->empty, elements->obstacle) == -1) 
-	{
-		free(line);
-		free_map(map->grid);
-		return(-1);
-	}
-	free(line);
-
-	return (0);
+    for (int y = 0; y < b->h; y++)
+    {
+        for (int x = 0; x < b->w; x++)
+        {
+            if (b->map[y][x] == b->o)
+                m[y][x] = 0;
+            else if (y == 0 || x == 0)
+                m[y][x] = 1;
+            else
+                m[y][x] = min3(m[y][x - 1], m[y - 1][x - 1], m[y - 1][x]) + 1;
+            if (m[y][x] > b->size)
+            {
+                b->size = m[y][x];
+                b->y = y - b->size + 1;
+                b->x = x - b->size + 1;
+            }
+        }
+    }
 }
 
-int find_min(int n1, int n2, int n3)
+void print_bsq(t_bsq *b)
 {
-	int min = n1;
-
-	if(n2 < min)
-		min = n2;
-	if(n3 < min)
-		min = n3;
-	return(min);
+    for (int y = b->y; y < b->y + b->size; y++)
+        for (int x = b->x; x < b->x + b->size; x++)
+            b->map[y][x] = b->f;
+    for (int y = 0; y < b->h; y++)
+        fprintf(stdout, "%s\n", b->map[y]);
 }
 
-void find_big_square(t_map* map, t_square* square, t_elements* elements)
+void bsq(FILE *fl)
 {
-	// matrix init
-	int matrix[map->height][map->width];
-	for(int i = 0; i < map->height; i++)
-	{
-		for(int j = 0; j < map->width; j++)
-			matrix[i][j] = 0;
-	}
+    t_bsq b = {0};
+    int err = 1;
 
-	for(int i = 0; i < map->height; i++)
-	{
-		for(int j = 0; j < map->width; j++)
-		{
-			if(map->grid[i][j] == elements->obstacle)
-				matrix[i][j] = 0;
-			else if(i == 0 || j == 0)
-				matrix[i][j] = 1;
-			else {
-				int min = find_min(matrix[i - 1][j],matrix[i - 1][j - 1], matrix[i][j - 1]);
-				matrix[i][j] = min + 1;
-			}
-
-			if(matrix[i][j] > square->size)
-			{
-				square->size = matrix[i][j];
-				square->i = i - matrix[i][j] + 1;
-				square->j = j - matrix[i][j] + 1;
-			}
-		}
-	}
+    if (fl && load_header(fl, &b) == 0)
+        b.map = calloc((size_t)b.h + 1, sizeof(char *));
+    if (b.map)
+    {
+        err = load_map(fl, &b);
+        if (!err)
+        {
+            find_bsq(&b);
+            print_bsq(&b);
+        }
+        free_map(b.map);
+    }
+    if (err)
+        fprintf(stderr, "Error: invalid map\n");
 }
 
-void print_filled_square(t_map* map, t_square* square, t_elements* elements)
+int main(int ac, char **av)
 {
+    if (ac == 1)
+        bsq(stdin);
+    for (int i = 1; i < ac; i++)
+    {
+        FILE *fl = fopen(av[i], "r");
 
-	for(int i = square->i; i < square->i + square->size; i++)
-	{
-		for(int j = square->j; j < square->j + square->size; j++)
-		{
-			if((i < map->height) && (j < map->width))
-				map->grid[i][j] = elements->full;
-		}
-	}
-
-	for(int i = 0; i < map->height; i++)
-	{
-		fputs(map->grid[i], stdout);
-		fputs("\n", stdout);          // fputc is not in the allowed functions
-	}
+        bsq(fl);
+        if (fl)
+            fclose(fl);
+        if (i < ac - 1)
+            fprintf(stdout, "\n");
+    }
+    return (0);
 }
 
-int execute_bsq(FILE* file)
-{
-	t_elements elements;
-	if(loadElements(file, &elements) == -1)
-		return(-1);
-
-	t_map map;
-	if(loadMap(file, &map, &elements) == -1)
-		return(-1);
-
-	t_square square;
-	square.size = 0; square.i = 0; square.j = 0;
-	find_big_square(&map, &square, &elements);
-	// printf("size: %d, i: %d, j: %d", square.size, square.i, square.j);
-	print_filled_square(&map, &square, &elements);
-	free_map(map.grid);
-	return(0);
-}
-
-int convert_file_pointer(char* name)
-{
-	FILE* file = fopen(name, "r");
-	if(!file)
-		return(-1);
-	int ret = 0;
-	ret = execute_bsq(file);
-	fclose(file);
-	return(ret);
-}
+		
