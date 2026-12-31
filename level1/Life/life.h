@@ -15,6 +15,6 @@ typedef struct s_game
     
 } t_game;
 
-int count_neughbors(t_game game, int x, int y);
+int count_neighbors(t_game game, int x, int y);
 
 #endif

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 290" width="700" height="290" role="img" aria-label="Each cell is the minimum of three neighbours plus one">
+<title>Each cell is the minimum of three neighbours plus one</title><rect width="700" height="290" rx="16" fill="#0f172a"/>
+<rect x="40" y="40" width="96" height="96" rx="5" fill="#1e293b" stroke="#38bdf8" stroke-width="3" />
+<text x="88.0" y="92" font-size="32" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">2</text>
+<text x="88.0" y="120" font-size="14" fill="#94a3b8" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">top-left</text>
+<rect x="160" y="40" width="96" height="96" rx="5" fill="#1e293b" stroke="#38bdf8" stroke-width="3" />
+<text x="208.0" y="92" font-size="32" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">2</text>
+<text x="208.0" y="120" font-size="14" fill="#94a3b8" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">top</text>
+<rect x="40" y="150" width="96" height="96" rx="5" fill="#1e293b" stroke="#38bdf8" stroke-width="3" />
+<text x="88.0" y="202" font-size="32" fill="#e2e8f0" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">2</text>
+<text x="88.0" y="230" font-size="14" fill="#94a3b8" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">left</text>
+<rect x="160" y="150" width="96" height="96" rx="5" fill="#1e293b" stroke="#facc15" stroke-width="3" />
+<text x="208.0" y="202" font-size="32" fill="#facc15" text-anchor="middle" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">3</text>
+<text x="208.0" y="230" font-size="14" fill="#94a3b8" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">this cell</text>
+<line x1="136" y1="136" x2="154.8" y2="147.0" stroke="#38bdf8" stroke-width="2.5"/><polygon points="160.0,150.0 151.0,150.1 155.7,142.1" fill="#38bdf8"/>
+<line x1="208" y1="136" x2="208.0" y2="144.0" stroke="#38bdf8" stroke-width="2.5"/><polygon points="208.0,150.0 203.4,142.3 212.6,142.3" fill="#38bdf8"/>
+<line x1="136" y1="198" x2="154.0" y2="198.0" stroke="#38bdf8" stroke-width="2.5"/><polygon points="160.0,198.0 152.3,202.6 152.3,193.4" fill="#38bdf8"/>
+<text x="300" y="86" font-size="26" fill="#facc15" text-anchor="start" font-weight="700" font-family="ui-monospace,Menlo,Consolas,monospace">min(2, 2, 2) + 1 = 3</text>
+<text x="300" y="132" font-size="16" fill="#e2e8f0" text-anchor="start" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">The three neighbours each end a 2 × 2 square.</text>
+<text x="300" y="159" font-size="16" fill="#e2e8f0" text-anchor="start" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">Together with this empty cell they form a 3 × 3.</text>
+<text x="300" y="186" font-size="16" fill="#e2e8f0" text-anchor="start" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">If one neighbour were smaller, an obstacle or an</text>
+<text x="300" y="213" font-size="16" fill="#e2e8f0" text-anchor="start" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">edge would be in the way, so the smallest one wins.</text>
+</svg>
